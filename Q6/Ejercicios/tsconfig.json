@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", // versión de JavaScript que se genera
+    "module": "ES2022", // usa import/export modernos
+    "moduleResolution": "bundler", // cómo se localizan los archivos importados
+    "rootDir": "./src", // dónde están los .ts
+    "outDir": "./dist", // dónde se guardan los .js generados
+    "strict": true, // activa todas las comprobaciones estrictas
+    "lib": ["ES2022", "DOM"] // conoce las APIs del navegador (DOM)
+  }
+}
