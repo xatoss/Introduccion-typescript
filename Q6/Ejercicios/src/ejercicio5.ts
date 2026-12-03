@@ -1,3 +1,8 @@
+/*Elige una API que usaste en el tema anterior. Copia un ejemplo de su respuesta JSON y escribe las
+interfaces necesarias (una por cada objeto anidado). Marca como opcionales las propiedades que no
+siempre aparecen y como readonly los identificadores.
+*/
+
 import { Taller } from "./models/taller";
 
 const yoga: Taller = {
